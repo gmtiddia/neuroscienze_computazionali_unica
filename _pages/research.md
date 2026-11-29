@@ -9,6 +9,19 @@ Il gruppo si occupa di neuroscienze computazionali, combinando modellistica mate
 ## Memoria di lavoro e plasticità sinaptica a breve termine
 Studio del ruolo dei processi di plasticità sinaptica a breve termine nei meccanismi di codifica e mantenimento dell'informazione durante la memoria di lavoro.
 
+La memoria di lavoro è un meccanismo che permette di mantenere in mente e manipolare le informazioni per un breve periodo di tempo. È una capacità che si usa nella vita quatidiana, per esempio per trattenere le indicazioni stradali, i dati di un problema che si vuole risolvere ed è anche fondamentale per la comunicazione verbale. 
+Dal punto di vista sperimentale viene studiata attraverso i compiti a risposta ritardata (delay-response tasks). Un esempio di delay-response task può essere quello descitto dalla [figura](#delay-response_task) sottostante.
+
+<a id="delay-response_task"></a>
+![delay-respone_task](/images/ScimmiaDelayResponseTask.png)
+*Esempio di delay-response task. Una scimmia è posta di fronte a due postazioni, in una delle quali viene inserito del cibo. Le postazioni sono quindi chiuse con un coperchio e nascoste con uno schermo nero per un tempo variabile. Una volta passato il tempo di attesa la scimmia dovrà indicare il punto in cui è stato messo il cibo.*
+
+
+Durante la delay-response task viene monitorata l'attività dei neuroni della parte dell'encefalo che dovrebbe essere imputata allo svolgimento di quel particolare compito. 
+
+I risultati ottenuti da questi esperimenti hanno portato alla creazione di due ipotesi. La prima è che la memoria di lavoro si manifesta con un'attivazione persistente dei neuroni durante tutta la delay-response task, quindi i neuroni si accendono e si spengono ad alta frequenza. Mentre la seconda, ma anche la più recente, dice che si manifesta con un'attività dei neuroni intermittente durante il periodo di assenza di stimolo, quindi con dei neuroni che si accendono e si spengono a bassa frequenza. È molto probabile che le due ipotesi siano entrambe in parte corrette, infatti l'attività dei neuroni varia in base al tipo e alla difficoltà del compito che si sta svolgendo. Quindi, è neccessario un modello che descriva i due andamenti esposti sopra.
+
+
 ## Simulazioni di reti neuronali su larga scala
 Simulazione di modelli di reti neuronali spiking su vasta scala per riprodurre e studiare le dinamiche dell'attività cerebrale e i fenomeni emergenti nei sistemi neuronali complessi.
 
