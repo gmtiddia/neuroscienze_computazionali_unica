@@ -4,36 +4,30 @@ title: "Ricerca"
 author_profile: false
 ---
 
-Il gruppo si occupa di neuroscienze computazionali, combinando modellistica matematica, simulazioni di reti neurali spiking e firing rate e analisi di dati per studiare i meccanismi alla base del funzionamento cerebrale e delle patologie neurologiche a diverse scale. Ecco le nostre linee di ricerca principali.
+Il gruppo si occupa di neuroscienze computazionali, sviluppando modelli matematici e simulazioni di reti neurali, sia spiking che basate sul firing rate, e integrando questi approcci con l'analisi di dati sperimentali. L'obiettivo è studiare i meccanismi alla base del funzionamento del sistema nervoso, dall'attività delle singole componenti neuronali alle dinamiche di rete, con particolare attenzione ai processi cognitivi e ai meccanismi coinvolti nelle patologie neurologiche. 
+
+Le nostre attività di ricerca si articolano principalmente nelle seguenti linee.
 
 ## Memoria di lavoro e plasticità sinaptica a breve termine
-Studio del ruolo dei processi di plasticità sinaptica a breve termine nei meccanismi di codifica e mantenimento dell'informazione durante la memoria di lavoro.
 
-La memoria di lavoro è un meccanismo che permette di mantenere in mente e manipolare le informazioni per un breve periodo di tempo. È una capacità che si usa nella vita quatidiana, per esempio per trattenere le indicazioni stradali, i dati di un problema che si vuole risolvere ed è anche fondamentale per la comunicazione verbale. 
-Dal punto di vista sperimentale viene studiata attraverso i compiti a risposta ritardata (delay-response tasks). Un esempio di delay-response task può essere quello descitto dalla [figura](#delay-response_task) sottostante.
-
-<a id="delay-response_task"></a>
-![delay-respone_task](/images/ScimmiaDelayResponseTask.png)
-*Esempio di delay-response task. Una scimmia è posta di fronte a due postazioni, in una delle quali viene inserito del cibo. Le postazioni sono quindi chiuse con un coperchio e nascoste con uno schermo nero per un tempo variabile. Una volta passato il tempo di attesa la scimmia dovrà indicare il punto in cui è stato messo il cibo.*
-
-
-Durante la delay-response task viene monitorata l'attività dei neuroni della parte dell'encefalo che dovrebbe essere imputata allo svolgimento di quel particolare compito. 
-
-I risultati ottenuti da questi esperimenti hanno portato alla creazione di due ipotesi. La prima è che la memoria di lavoro si manifesta con un'attivazione persistente dei neuroni durante tutta la delay-response task, quindi i neuroni si accendono e si spengono ad alta frequenza. Mentre la seconda, ma anche la più recente, dice che si manifesta con un'attività dei neuroni intermittente durante il periodo di assenza di stimolo, quindi con dei neuroni che si accendono e si spengono a bassa frequenza. È molto probabile che le due ipotesi siano entrambe in parte corrette, infatti l'attività dei neuroni varia in base al tipo e alla difficoltà del compito che si sta svolgendo. Quindi, è neccessario un modello che descriva i due andamenti esposti sopra.
+La memoria di lavoro è un meccanismo che permette di mantenere in mente e manipolare le informazioni per un breve periodo di tempo. È una capacità che si usa nella vita quotidiana, per esempio per trattenere le indicazioni stradali, i dati di un problema che si vuole risolvere ed è anche fondamentale per la comunicazione verbale. Da un punto di vista di dinamica neuronale che sottende questo processo cognitivo, sono state fatte due ipotesi. La prima è che la memoria di lavoro si manifesti con un'attivazione persistente dei neuroni durante tutta la delay-response task, con neuroni che emettono segnali ad alta frequenza. La seconda suggerisce un meccanismo in cui la memoria durante il delay sia mantenuta principalmente dal lato sinaptico, con un'attività dei neuroni intermittente e a bassa frequenza. Si tratta di teorie attualmente in studio, con diversi modelli computazionali sviluppati per testarne l'efficacia. Risultati sperimentali non forniscono un quadro univoco, suggerendo che in qualche modo questi meccanismi possano entrambi essere presenti, modulati da ulteriori meccanismi sinaptici o neuronali. Lo scopo di questo filone di ricerca e cercare di realizzare dei modelli in grado di migliorare la comprensione della memoria di lavoro da un punto di vista della dinamica delle singole componenti delle reti neuronali.
 
 
 ## Simulazioni di reti neuronali su larga scala
-Simulazione di modelli di reti neuronali spiking su vasta scala per riprodurre e studiare le dinamiche dell'attività cerebrale e i fenomeni emergenti nei sistemi neuronali complessi.
 
-## Apprendimento e plasticità sinaptica a lungo termine
-Studio dei meccanismi di apprendimento attraverso simulazioni di reti neuronali dotate di plasticità sinaptica a lungo termine, con particolare attenzione alle dinamiche dell'attività neurale e alla formazione e modifica delle connessioni sinaptiche.
+In questo filone di ricerca ci occupiamo della simulazione di modelli di reti neurali spiking su larga scala con un architettura basata su dati anatomici e fisiologici. Si vuole poi analizzare l'attività neurale di queste reti al variare dei parametri sinaptici e neuronali, o ancora analizzare i risultati del modello per ricavare, a partire dall'attività dei singoli neuroni, dei segnali di vasta scala che possano poi essere comparati con risultati clinici. Un esempio potrebbe essere l'estrazione del segnale BOLD della risonanza magnetica funzionale a partire dagli spike dei neuroni appartenenti a popolazioni di neuroni di modelli che rappresentano aree della corteccia cerebrale. Abbiamo anche lavorato a degli studi per studiare l'impatto dell'eterogeneità dei parametri della rete sulla dinamica dei modelli.
+
+
+## Plasticità sinaptica a lungo termine e plasticità strutturale
+
+Il nostro cervello è plastico: continuamente nuove connessioni vengono create, alcune vengono distrutte e molte altre ancora evolvono, diventando più o meno efficaci nella trasmissione degli inpulsi che permettono ai neuroni di comunicare. Questi fenomeni avvengono su tempi scala delle ore, o dei giorni, e permettono il mantenimento delle informazioni nel nostro cervello per tempi lunghi, anche per tutta la vita. Esistono diversi modelli che implementano meccanismi di *plasticità sinaptica*, che modellano quindi con delle equazioni differenziali la dinamica delle sincole sinapsi. Parte delle attività del nostro gruppo consiste nell'utilizzare questi modelli nella realizzazione di protocolli di apprendimento biologicamente realistici, e per valutare l'impatto dei singoli meccanismi sul processo di apprendimento. Il cambiamento di topologia della rete (i.e., la creazione o distruzione di connessioni) prende il nome di *plasticità strutturale* e anche questo è un fenomeno di grande interesse legato all'apprendimento. Come per la plasticità sinaptica in generale, anche per la plasticità strutturale abbiamo lavorato a diversi modelli, sia spiking che basati sul firing rate e supportati da un framework teorico, che permettono di valutare l'importanza di questi meccanismi sull'apprendimento.
+
 
 ## Approcci multiscala di meccanismi neurali e sinaptici
-Sviluppo di modelli in grado di legare meccanismi a livello della dinamica sinaptica o neuronale a meccanismi di natura molecolare, con particolare attenzione all'impatto di proteine coinvolte nella dinamica e eventuali loro mutazioni.
 
-## Plasticità strutturale
-Sviluppo di modelli teorici e computazionali per investigare i meccanismi della plasticità strutturale e il loro impatto sull'organizzazione, la dinamica e le capacità computazionali delle reti neuronali.
+Nella maggior parte delle linee di ricerca menzionate sopra, i modelli di neurone sono basati su equazioni differenziali che hanno come variabile di stato il potenziale elettrico della membrana del neurone, o anche il rateo di emissione degli spikes (i.e., il firing rate). Si tratta di modelli astratti, che catturano solo gli aspetti generali della dinamica del neurone. È però noto che molti aspetti della dinamica ed eventuali anomalie sono collegate a meccanismi di natura molecolare. Questo filone di ricerca si propone quindi di unire le competenze della biofisica computazionale con quella delle neuroscienze computazionali per realizzare modelli neurali e sinaptici in grado di implementare meccanismi di natura molecolare in modo che influenzino la dinamica in modo simile a quanto accade nelle controparti biologiche. Questo non solo permette di realizzare modelli più realistici, ma in particolare permette di mettere in relazione scale biologiche differenti, fornendo un maggior dettaglio dell'impatto di meccanismi multiscala. Si potrebbe ad esempio valutare l'impatto della mutazione di alcune proteine nella dinamica di popolazioni di neuroni adibite a un certo scopo.
+
 
 ## Tecnologie per la simulazione
-Sviluppo e ottimizzazione di strumenti e tecnologie per la simulazione efficiente di reti neuronali su larga scala, con particolare attenzione alla piattaforma NEST GPU e all'utilizzo di acceleratori hardware.
 
+Una parte importante delle simulazioni è, ovviamente, il software che si utilizza: non solo in relazione all'efficienza, ma anche per la flessibilità e la possibilità di integrare con facilità modelli e feature. Da questo punto di vista siamo attivi nello sviluppo e nell'ottimizzazione di strumenti di simulazione per le reti neurali spiking su GPU, con particolare riferimento alla libreria [NEST GPU](https://nest-gpu.readthedocs.io/en/latest/). Ci occupiamo non solo dell'implementazione di modelli di neuroni, sinapsi o di reti di neuroni, ma anche del benchmarking del simulatore (sia in termini di performance che di consumo energetico) e della validazione rispetto al più diffuso simulatore spiking NEST, di cui NEST GPU è l'implementazione per GPU Nvidia.
