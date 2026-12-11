@@ -28,9 +28,18 @@
 - name: "Adriano Altea"
   level: "triennale"      # triennale | magistrale | dottorato
   year: 2021              # anno di discussione, anche previsto
-  title: "Titolo provvisorio"
+  title: "Simulazioni di modelli di microcircuiti corticali basati su reti di neuroni spiking"
   supervisor: "Bruno Golosio"
   cosupervisor: ""
+  status: ""      # lascia vuoto se discussa
+  link: ""
+
+- name: "Luca Sergi"
+  level: "dottorato"      # triennale | magistrale | dottorato
+  year: 2027              # anno di discussione, anche previsto
+  title: "Brain dynamics: from single neurons to large-scale neuronal networks"
+  supervisor: "Bruno Golosio"
+  cosupervisor: "Paolo Ruggerone"
   status: ""      # lascia vuoto se discussa
   link: ""
 
