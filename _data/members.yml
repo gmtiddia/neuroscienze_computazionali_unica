@@ -1,6 +1,6 @@
 - name: "Bruno Golosio"
   role: "Professore"
-  photo: "/images/bg.png"
+  photo: "/images/bg.jpg"
   bio: "Coordinatore del gruppo di ricerca, con particolare riferimento a tematiche di sviluppo di reti su larga scala, tecnologie di simulazione e realizzazione di framework teorici per lo studio della plasticità sinaptica."
   email: golosio@unica.it
   orcid: "0000-0001-5144-6932"
@@ -8,7 +8,7 @@
 
 - name: "Paolo Ruggerone"
   role: "Professore"
-  photo: "/images/pr.png"
+  photo: "/images/pr.jpg"
   bio: "Coordinatore del gruppo di ricerca, con particolare riferimento alle tematiche di approcci multiscala che legano dinamica molecolare e modellistica sinaptica e neuronale."
   email: paolo.ruggerone@unica.it
   orcid: "0000-0003-0825-0824"
@@ -16,7 +16,7 @@
 
 - name: "Gianmarco Tiddia"
   role: "Postdoc"
-  photo: "/images/gt.png"
+  photo: "/images/gt.jpeg"
   bio: "Interessi: HPC, simulazioni spiking, plasticità sinaptica, analisi dati, IA applicata a dati clinici."
   email: gianmarco.tiddia@unica.it
   orcid: "0000-0001-7524-0285"
