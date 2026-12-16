@@ -14,6 +14,8 @@ In questo filone di ricerca ci occupiamo della simulazione di reti neuronali spi
 
 Un ulteriore aspetto riguarda la possibilità di ricavare, a partire dall'attività dei singoli neuroni, segnali macroscopici confrontabili con osservazioni sperimentali e cliniche. Ad esempio, è possibile ottenere una stima del segnale BOLD della risonanza magnetica funzionale (fMRI) a partire dall'attività di popolazioni neuronali che rappresentano specifiche aree della corteccia cerebrale. Studiamo inoltre l'impatto dell'eterogeneità dei parametri neuronali e sinaptici sulle dinamiche delle reti.
 
+![L'immagine sottostante mostra lo schema di una rete che abbiamo simulato, che rappresenta 32 aree della corteccia cerebrale del macaco (adattata da [Tiddia et. al, 2022](https://doi.org/10.3389/fninf.2022.883333)).](/images/schema_mam.png)
+
 
 ## Modellizzazione multiscala di meccanismi neurali e sinaptici
 
@@ -28,6 +30,7 @@ L'apprendimento e la formazione di memorie a lungo termine si basano sulla capac
 
 Una parte delle nostre attività di ricerca è dedicata allo sviluppo e allo studio di modelli computazionali che implementano questi meccanismi, sia in reti spiking che basate sul *firing rate*. Attraverso simulazioni numeriche e approcci teorici, indaghiamo come le modificazioni delle connessioni influenzino la capacità delle reti di apprendere, consolidare e recuperare informazioni, con particolare attenzione all'organizzazione delle popolazioni neuronali e alla formazione di rappresentazioni di memoria. Il comportamento delle reti plastiche non può essere ricondotto a quello di singoli neuroni isolati: l'attività dei neuroni modella la connettività e la connettività, a sua volta, modella l'attività. Con approcci di campo medio, raggruppiamo neuroni e connessioni in classi, in base al ruolo avuto durante l'apprendimento, e descriviamo come l'attività media di ciascuna popolazione dipenda da quella di tutte le altre, proprio attraverso i legami che la plasticità ha creato, rafforzato o eliminato.
 
+![Nell'immagine potete vedere lo schema di un modello di rete firing rate per lo studio dell'apprendimento che è stata sviluppata dal nostro gruppo (adattata da [Tiddia et al., 2024](https://doi.org/10.1103/PhysRevE.110.044311)).](/images/schema_rete_feedforward.png)
 
 ## Memoria di lavoro e plasticità sinaptica a breve termine
 
@@ -37,7 +40,7 @@ Due principali ipotesi attribuiscono questo ruolo, rispettivamente, all'attivit�
 
 
 ## Tecnologie per la simulazione
-Una componente importante delle nostre attività riguarda lo sviluppo e l'ottimizzazione di strumenti software per la simulazione di reti neuronali spiking su larga scala. In particolare, ci occupiamo dello sviluppo di modelli neuronali e sinaptici e della loro implementazione su architetture GPU, con particolare riferimento alla libreria [NEST GPU](https://nest-gpu.readthedocs.io/en/latest/).
+Una componente importante delle nostre attività riguarda lo sviluppo e l'ottimizzazione di strumenti software per la simulazione di reti neuronali spiking su larga scala. In particolare, ci occupiamo dello sviluppo di modelli neuronali e sinaptici e della loro implementazione su architetture GPU, con particolare riferimento alla libreria [NEST GPU](software.md##NESTGPU).
 
 Le attività comprendono anche il benchmarking del simulatore, sia in termini di prestazioni computazionali che di consumo energetico, e la validazione dei risultati rispetto al simulatore NEST, uno degli strumenti di riferimento per la simulazione di reti neuronali spiking.
 
