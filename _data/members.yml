@@ -24,14 +24,14 @@
 
 - name: "Luca Sergi"
   role: "Dottorando"
-  photo: "/images/profile.png"
+  photo: "/images/ls.jpg"
   bio: "Interessi: HPC, modellistica di sinapsi e neuroni, plasticità sinaptica, system neurobiology."
   orcid: "0009-0006-4633-186X"
   alumni: false
 
 - name: "Antonio Incollu"
   role: "Dottorando"
-  photo: "/images/profile.png"
+  photo: "/images/ai.jpeg"
   bio: "Interessi: formulazione di modelli teorici mediante approcci di campo medio per lo studio della dinamica di reti neurali."
   email: antonio.incollu@unica.it
   orcid: "0009-0001-1017-0906"
@@ -39,7 +39,7 @@
 
 - name: "Simone Rubiu"
   role: "Dottorando"
-  photo: "/images/profile.png"
+  photo: "/images/sr.jpeg"
   bio: "Interessi: simulazioni spiking, plasticità sinaptica e memoria di lavoro."
   email: simone.rubiu@unica.it
   orcid: "0009-0008-6952-7982"
