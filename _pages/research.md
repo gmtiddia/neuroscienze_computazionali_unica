@@ -24,7 +24,7 @@ Nella maggior parte delle linee di ricerca trattate, i modelli di neurone sono b
 
 Un particolare interesse è rivolto ai meccanismi di plasticità sinaptica, studiati a diversi livelli di descrizione: dalle modificazioni dell'efficacia delle connessioni, sia a breve che a lungo termine, ai processi biochimici intracellulari che le regolano, come la segnalazione mediata dal calcio e dalla chinasi CaMKII. Questi approcci permettono di indagare il contributo dei diversi meccanismi ai processi di apprendimento e memoria, mettendo in relazione le dinamiche molecolari e sinaptiche con l'attività collettiva delle reti neuronali.
 
-![Dinamica CaMKII.]({{ site.baseurl }}/images/camkIIdyn.png)
+![Dinamica CaMKII.]({{ site.baseurl }}/images/camkIIdyn.jpeg)
 
 *Schema della crescita delle spine dendritiche mediato dalla proteina CaMKII, che viene attivata dall'ingresso dello ione calcio all'interno del neurone per l'azione dei recettori NMDA. (Itzy, CC BY-SA 3.0, via Wikimedia Commons).*
 
