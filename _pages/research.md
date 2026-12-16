@@ -16,7 +16,7 @@ Un ulteriore aspetto riguarda la possibilità di ricavare, a partire dall'attivi
 
 ![Schema di una rete della corteccia del macaco.]({{ site.baseurl }}/images/schema_mam.png)
 
-*L'immagine mostra lo schema di una rete che abbiamo simulato, che rappresenta 32 aree della corteccia cerebrale del macaco (adattato da [Tiddia et al., 2022](https://doi.org/10.3389/fninf.2022.883333)).*
+*Schema di una rete che abbiamo simulato, che rappresenta 32 aree della corteccia cerebrale del macaco (adattato da [Tiddia et al., 2022](https://doi.org/10.3389/fninf.2022.883333)).*
 
 ## Modellizzazione multiscala di meccanismi neurali e sinaptici
 
@@ -24,6 +24,9 @@ Nella maggior parte delle linee di ricerca trattate, i modelli di neurone sono b
 
 Un particolare interesse è rivolto ai meccanismi di plasticità sinaptica, studiati a diversi livelli di descrizione: dalle modificazioni dell'efficacia delle connessioni, sia a breve che a lungo termine, ai processi biochimici intracellulari che le regolano, come la segnalazione mediata dal calcio e dalla chinasi CaMKII. Questi approcci permettono di indagare il contributo dei diversi meccanismi ai processi di apprendimento e memoria, mettendo in relazione le dinamiche molecolari e sinaptiche con l'attività collettiva delle reti neuronali.
 
+![Dinamica CaMKII.]({{ site.baseurl }}/images/schema_rete_feedforward.png)
+
+*Schema della crescita delle spine dendritiche mediato dalla proteina CaMKII, che viene attivata dall'ingresso dello ione calcio all'interno del neurone per l'azione dei recettori NMDA. (Itzy, CC BY-SA 3.0, via Wikimedia Commons).*
 
 ## Plasticità sinaptica e strutturale nell'apprendimento e nella memoria
 
@@ -33,7 +36,7 @@ Una parte delle nostre attività di ricerca è dedicata allo sviluppo e allo stu
 
 ![Schema di un modello di rete feedforward firing-rate.]({{ site.baseurl }}/images/schema_rete_feedforward.png)
 
-*Nell'immagine è riportato lo schema di un modello di rete firing-rate per lo studio dell'apprendimento, sviluppato dal nostro gruppo (adattato da [Tiddia et al., 2024](https://doi.org/10.1103/PhysRevE.110.044311)).*
+*Schema di un modello di rete firing-rate per lo studio dell'apprendimento, sviluppato dal nostro gruppo (adattato da [Tiddia et al., 2024](https://doi.org/10.1103/PhysRevE.110.044311)).*
 
 ## Memoria di lavoro e plasticità sinaptica a breve termine
 
@@ -41,9 +44,17 @@ La memoria di lavoro è il processo cognitivo che permette di mantenere e manipo
 
 Due principali ipotesi attribuiscono questo ruolo, rispettivamente, all'attività persistente di specifiche popolazioni neuronali e a modificazioni transitorie dell'efficacia sinaptica (*short-term plasticity*), che permetterebbero di mantenere informazioni anche in presenza di un'attività neuronale intermittente. Le nostre attività di ricerca si concentrano sullo sviluppo di modelli computazionali per studiare questi meccanismi e comprenderne il contributo al mantenimento e alla manipolazione delle informazioni.
 
+![Rete modello WM.]({{ site.baseurl }}/images/wm_model.png)
+
+*Dinamica della rete spiking in cui è stato indotto un comportamento compatibile con la memoria di lavoro utilizzando la plasticità sinaptica a breve termine (adattato da [Tiddia et al., 2026](https://doi.org/10.1103/zcmm-3cgh)).*
+
 
 ## Tecnologie per la simulazione
 Una componente importante delle nostre attività riguarda lo sviluppo e l'ottimizzazione di strumenti software per la simulazione di reti neuronali spiking su larga scala. In particolare, ci occupiamo dello sviluppo di modelli neuronali e sinaptici e della loro implementazione su architetture GPU, con particolare riferimento alla libreria [NEST GPU](/neuroscienze_computazionali_unica/software/#nest-gpu).
 
 Le attività comprendono anche il benchmarking del simulatore, sia in termini di prestazioni computazionali che di consumo energetico, e la validazione dei risultati rispetto al simulatore NEST, uno degli strumenti di riferimento per la simulazione di reti neuronali spiking.
+
+![Scaling per costruzione della rete.]({{ site.baseurl }}/images/scalingngpu.png)
+
+*Esempio di strong scaling, in cui abbiamo misurato il tempo di simulazione del modello della corteccia del macaco su NEST GPU, simulato per 10 secondi di attività neurale su LEONARDO Booster (adattato da [Golosio et al., 2026](https://doi.org/10.1088/2634-4386/ae65d2)).*
 
